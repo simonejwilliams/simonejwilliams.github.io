@@ -1,1 +1,0 @@
-Upload index.html, cv.pdf and the images folder to the root of your GitHub Pages repository. Open index.html locally to preview. Replace cv.pdf with your finalized CV when ready. The supplied CV is an in-progress document; review it before public deployment.
